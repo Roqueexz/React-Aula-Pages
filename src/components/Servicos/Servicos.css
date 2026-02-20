@@ -1,0 +1,43 @@
+.servicos {
+  padding: 4rem 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.servicos-titulo {
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+.servicos-lista {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.servico-item {
+  background-color: #f4f4f4;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  max-width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servico-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.servico-titulo {
+  font-size: 1.3rem;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.servico-descricao {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
